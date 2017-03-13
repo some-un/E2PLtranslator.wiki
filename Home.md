@@ -14,6 +14,18 @@ The amount of time we had to spend on that surprised us.
 
 * We would like git to ask us for password only once when using tools different than a command line client (meaning: IDEs)
 * How you can make the wiki look beautiful, surprised us (especially bullet points and the footer!)
+
+##Iteration 4, task 5:
+
+* User experience of all the development tools used is what we'd like to be improved.
+* Issues with running Gradle surprised us (in a negative way).
+
+## Iteration 4, task 6:
+
+* The assignment would be worthwile if it wouldn't require of us this amount of time for the amount of credits we are supposed to obtain by doing it, as it renders us unable to work on what matters more, which is research.
+* It was too time consuming (neither easy nor difficult).
+* No time for giving suggestions for improvements has left after fullfiling all the requirements.
+* For the above reason, we did no optional tasks.
  
 Names:
 - some-un: TK
