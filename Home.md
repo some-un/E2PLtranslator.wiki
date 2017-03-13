@@ -27,6 +27,9 @@ The amount of time we had to spend on that surprised us.
 * No time for giving suggestions for improvements has left after fullfiling all the requirements.
 * For the above reason, we did no optional tasks.
  
+# Final Note:
+We consider this assignment as complete. Thanks WASP!
+
 Names:
 - some-un: TK
 - Mohammad-Ali-Nazari: contact for more
