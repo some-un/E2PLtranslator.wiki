@@ -11,5 +11,7 @@ The amount of time we had to spend on that surprised us.
 We developed version v0.2 of our basic software. We added small modifications to the program, we used test driven development, and created a conflict to solve it. All went well, not in a fully autonomous way! We would like to improve our build tool. We were surprised by Ant, and by seeing how this WASP could be difficult yet simple.
  
 Names:
+
 some-un: TK 
+
 Mohammad-Ali-Nazari: contact for more
