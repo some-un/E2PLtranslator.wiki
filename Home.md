@@ -12,6 +12,5 @@ We developed version v0.2 of our basic software. We added small modifications to
  
 Names:
 
--- some-un: TK 
-
--- Mohammad-Ali-Nazari: contact for more
+- some-un: TK 
+- Mohammad-Ali-Nazari: contact for more
