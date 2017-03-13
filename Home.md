@@ -16,5 +16,5 @@ The amount of time we had to spend on that surprised us.
 * How you can make the wiki look beautiful, surprised us (especially bullet points and the footer!)
  
 Names:
-some-un: TK
-Mohammad-Ali-Nazari: contact for more
+-some-un: TK
+- Mohammad-Ali-Nazari: contact for more
